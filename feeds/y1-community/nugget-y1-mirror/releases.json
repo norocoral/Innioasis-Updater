@@ -178,15 +178,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912017387"
       },
       {
-        "id": 912262354,
+        "id": 912841766,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/stats.txt",
-        "size": 6367,
+        "size": 6369,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:57Z",
-        "updated_at": "2026-12-20T19:41:57Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912262354"
+        "created_at": "2026-12-20T22:29:39Z",
+        "updated_at": "2026-12-20T22:29:40Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912841766"
       }
     ],
     "mirror_downloads": 0,
@@ -438,15 +438,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/910814074"
       },
       {
-        "id": 912262180,
+        "id": 912841630,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9/stats.txt",
         "size": 6368,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:55Z",
-        "updated_at": "2026-12-20T19:41:55Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912262180"
+        "created_at": "2026-12-20T22:29:37Z",
+        "updated_at": "2026-12-20T22:29:38Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912841630"
       }
     ],
     "mirror_downloads": 0,
@@ -665,15 +665,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/907032490"
       },
       {
-        "id": 912262042,
+        "id": 912841509,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/stats.txt",
         "size": 5121,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:52Z",
-        "updated_at": "2026-12-20T19:41:53Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912262042"
+        "created_at": "2026-12-20T22:29:35Z",
+        "updated_at": "2026-12-20T22:29:36Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912841509"
       }
     ],
     "mirror_downloads": 0,
@@ -877,15 +877,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/889079841"
       },
       {
-        "id": 912261925,
+        "id": 912841373,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/stats.txt",
         "size": 4939,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:50Z",
-        "updated_at": "2026-12-20T19:41:50Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912261925"
+        "created_at": "2026-12-20T22:29:33Z",
+        "updated_at": "2026-12-20T22:29:33Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912841373"
       }
     ],
     "mirror_downloads": 0,
@@ -1089,15 +1089,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/885102673"
       },
       {
-        "id": 912261794,
+        "id": 912841249,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/stats.txt",
         "size": 4939,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:48Z",
-        "updated_at": "2026-12-20T19:41:48Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912261794"
+        "created_at": "2026-12-20T22:29:31Z",
+        "updated_at": "2026-12-20T22:29:31Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912841249"
       }
     ],
     "mirror_downloads": 0,
@@ -1301,15 +1301,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/880432665"
       },
       {
-        "id": 912261636,
+        "id": 912841164,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/stats.txt",
         "size": 4931,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:45Z",
-        "updated_at": "2026-12-20T19:41:46Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912261636"
+        "created_at": "2026-12-20T22:29:29Z",
+        "updated_at": "2026-12-20T22:29:29Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912841164"
       }
     ],
     "mirror_downloads": 0,
@@ -1513,15 +1513,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/871565426"
       },
       {
-        "id": 912261512,
+        "id": 912841058,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/stats.txt",
         "size": 4940,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:43Z",
-        "updated_at": "2026-12-20T19:41:43Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912261512"
+        "created_at": "2026-12-20T22:29:27Z",
+        "updated_at": "2026-12-20T22:29:27Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912841058"
       }
     ],
     "mirror_downloads": 0,
@@ -1725,15 +1725,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/864854830"
       },
       {
-        "id": 912261319,
+        "id": 912840956,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/stats.txt",
         "size": 5003,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:41Z",
-        "updated_at": "2026-12-20T19:41:41Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912261319"
+        "created_at": "2026-12-20T22:29:25Z",
+        "updated_at": "2026-12-20T22:29:25Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840956"
       }
     ],
     "mirror_downloads": 0,
@@ -1937,15 +1937,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/863036218"
       },
       {
-        "id": 912261110,
+        "id": 912840827,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/stats.txt",
         "size": 4992,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:38Z",
-        "updated_at": "2026-12-20T19:41:39Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912261110"
+        "created_at": "2026-12-20T22:29:22Z",
+        "updated_at": "2026-12-20T22:29:23Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840827"
       }
     ],
     "mirror_downloads": 0,
@@ -2149,15 +2149,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/862070476"
       },
       {
-        "id": 912260948,
+        "id": 912840677,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/stats.txt",
         "size": 4992,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:36Z",
-        "updated_at": "2026-12-20T19:41:36Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912260948"
+        "created_at": "2026-12-20T22:29:20Z",
+        "updated_at": "2026-12-20T22:29:21Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840677"
       }
     ],
     "mirror_downloads": 0,
@@ -2361,15 +2361,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/847712433"
       },
       {
-        "id": 912260775,
+        "id": 912840548,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/stats.txt",
         "size": 4999,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:34Z",
-        "updated_at": "2026-12-20T19:41:34Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912260775"
+        "created_at": "2026-12-20T22:29:18Z",
+        "updated_at": "2026-12-20T22:29:19Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840548"
       }
     ],
     "mirror_downloads": 0,
@@ -2573,15 +2573,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/840479984"
       },
       {
-        "id": 912260545,
+        "id": 912840426,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/stats.txt",
         "size": 4997,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:32Z",
-        "updated_at": "2026-12-20T19:41:32Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912260545"
+        "created_at": "2026-12-20T22:29:16Z",
+        "updated_at": "2026-12-20T22:29:16Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840426"
       }
     ],
     "mirror_downloads": 0,
@@ -3600,15 +3600,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833585007"
       },
       {
-        "id": 912260321,
+        "id": 912840306,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/stats.txt",
         "size": 5121,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:29Z",
-        "updated_at": "2026-12-20T19:41:29Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912260321"
+        "created_at": "2026-12-20T22:29:14Z",
+        "updated_at": "2026-12-20T22:29:14Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840306"
       },
       {
         "id": 833585009,
@@ -3823,15 +3823,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830990468"
       },
       {
-        "id": 912260128,
+        "id": 912840193,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/stats.txt",
         "size": 4993,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:27Z",
-        "updated_at": "2026-12-20T19:41:27Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912260128"
+        "created_at": "2026-12-20T22:29:12Z",
+        "updated_at": "2026-12-20T22:29:12Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840193"
       }
     ],
     "mirror_downloads": 0,
@@ -4035,15 +4035,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826901010"
       },
       {
-        "id": 912259939,
+        "id": 912840062,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/stats.txt",
         "size": 4991,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:24Z",
-        "updated_at": "2026-12-20T19:41:24Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912259939"
+        "created_at": "2026-12-20T22:29:09Z",
+        "updated_at": "2026-12-20T22:29:10Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912840062"
       }
     ],
     "mirror_downloads": 0,
@@ -4247,15 +4247,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821498910"
       },
       {
-        "id": 912259731,
+        "id": 912839950,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/stats.txt",
         "size": 4992,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:22Z",
-        "updated_at": "2026-12-20T19:41:22Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912259731"
+        "created_at": "2026-12-20T22:29:07Z",
+        "updated_at": "2026-12-20T22:29:08Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912839950"
       }
     ],
     "mirror_downloads": 0,
@@ -4459,15 +4459,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802217458"
       },
       {
-        "id": 912259573,
+        "id": 912839840,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/stats.txt",
         "size": 4997,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:19Z",
-        "updated_at": "2026-12-20T19:41:20Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912259573"
+        "created_at": "2026-12-20T22:29:05Z",
+        "updated_at": "2026-12-20T22:29:06Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912839840"
       }
     ],
     "mirror_downloads": 0,
@@ -4671,15 +4671,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269799"
       },
       {
-        "id": 912259429,
+        "id": 912839693,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/stats.txt",
         "size": 4999,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:17Z",
-        "updated_at": "2026-12-20T19:41:17Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912259429"
+        "created_at": "2026-12-20T22:29:03Z",
+        "updated_at": "2026-12-20T22:29:03Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912839693"
       }
     ],
     "mirror_downloads": 0,
@@ -4883,15 +4883,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780603244"
       },
       {
-        "id": 912259284,
+        "id": 912839598,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/stats.txt",
         "size": 4991,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:15Z",
-        "updated_at": "2026-12-20T19:41:15Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912259284"
+        "created_at": "2026-12-20T22:29:01Z",
+        "updated_at": "2026-12-20T22:29:01Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912839598"
       }
     ],
     "mirror_downloads": 0,
@@ -5084,15 +5084,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/777168133"
       },
       {
-        "id": 912259117,
+        "id": 912839485,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/stats.txt",
         "size": 4873,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:12Z",
-        "updated_at": "2026-12-20T19:41:13Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912259117"
+        "created_at": "2026-12-20T22:28:59Z",
+        "updated_at": "2026-12-20T22:28:59Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912839485"
       }
     ],
     "mirror_downloads": 0,
@@ -5285,15 +5285,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/775431074"
       },
       {
-        "id": 912258956,
+        "id": 912839372,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/stats.txt",
         "size": 4871,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-20T19:41:10Z",
-        "updated_at": "2026-12-20T19:41:10Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912258956"
+        "created_at": "2026-12-20T22:28:56Z",
+        "updated_at": "2026-12-20T22:28:57Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/912839372"
       }
     ],
     "mirror_downloads": 0,
