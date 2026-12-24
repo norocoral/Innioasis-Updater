@@ -28,7 +28,7 @@
         "name": "update.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
         "size": 33575121,
-        "download_count": 75,
+        "download_count": 76,
         "content_type": "application/zip",
         "created_at": "2026-12-15T02:58:28Z",
         "updated_at": "2026-12-15T02:58:30Z",
@@ -36,7 +36,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 75,
+    "downloads": 76,
     "download_breakdown": {
       "tag": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
       "mirrors": "",
@@ -44,7 +44,7 @@
         {
           "name": "update.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
-          "downloads": 75
+          "downloads": 76
         }
       ],
       "portable": []
@@ -75,8 +75,8 @@
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/739536420"
       }
     ],
-    "mirror_downloads": 274,
-    "downloads": 274,
+    "mirror_downloads": 276,
+    "downloads": 276,
     "download_breakdown": {
       "tag": "stable-v0.6.1",
       "mirrors": "y1-community/rockbox-mirror",

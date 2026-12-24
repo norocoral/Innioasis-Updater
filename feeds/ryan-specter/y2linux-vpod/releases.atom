@@ -13,10 +13,10 @@
     <link rel="alternate" type="text/html" href="https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.9.0"/>
     <innioasis:tag_name>0.9.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>0</innioasis:downloads>
+    <innioasis:downloads>2</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip" title="rom_y2.zip" length="237903293" type="application/zip" innioasis:download_count="0" innioasis:asset_id="935905379"/>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="935905374"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip" title="rom_y2.zip" length="365870908" type="application/zip" innioasis:download_count="2" innioasis:asset_id="936900597"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="936900600"/>
     <content type="text">Preview development build. Not a finished release.
 
 Iridium Full for the Innioasis Y2: the master build with Iridium, vPod, all firmware choices and the Linux desktop. For power users and people who want to tinker with Linux on a Y2. If you simply want one iPod classic firmware, choose that firmware in Innioasis Updater instead.
@@ -27,6 +27,7 @@ Install:
 3. Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
 What changed in this build (24 December 2026):
+- Iridium Full again ships the full selector. This rebuild stages RepriseOS, Rockbox 6G, PodBox, RockPod, iPod Classic and the Linux desktop from the first-install zip, so the Rockbox builds are offered and start from the selector again.
 - Restored the video decoder helper at /data/podium/bin/podium-video in every first-install image. The iPod Videos menu now decodes movies to proper frames instead of green corrupted pixels. The helper reports the film&#x27;s audio rate: 48 kHz movie sound plays through the guest and the output returns to 44.1 kHz for music. The builder now refuses to make a guest image without the helper.
 - Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings &gt; Developer.
 - Normal setup boots the prepared guest. If starting the guest fails, the ready page reads &quot;Your iPod is ready&quot; then &quot;Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)&quot;, with a Start button.
@@ -37,7 +38,7 @@ What changed in this build (24 December 2026):
 - All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.
 - Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.
 
-Checks: the zip was rebuilt on the Mac from the working tree after the previous build was found to lack the movie helper. Every image was checked for the helper at /usr/share/podium/seed/podium/bin/podium-video with SHA-256 10158cac6ba9543185334fde9b6f8684e95fac179676a0f58dfd059676d66089. The helper decoded a 640x360 H.264 movie with 48 kHz AAC using the rootfs libraries, produced 320x240 RGB565 frames and wrote audio_rate=48000. Own extension catalog and packages, Linux payload, Rockbox add-ons, updated Extras, updated tools and HFS+ helpers are inside. The Y2 was not flashed and on-device behaviour is not verified. SHA-256 is in SHA256SUMS.
+Checks: the zip was rebuilt on the Mac from the working tree after the previous build was found to lack the movie helper. Every image was checked for the helper at /usr/share/podium/seed/podium/bin/podium-video with SHA-256 10158cac6ba9543185334fde9b6f8684e95fac179676a0f58dfd059676d66089. The helper decoded a 640x360 H.264 movie with 48 kHz AAC using the rootfs libraries, produced 320x240 RGB565 frames and wrote audio_rate=48000. Own extension catalog and packages, Linux payload, Rockbox add-ons, updated Extras, updated tools and HFS+ helpers are inside. The Iridium Full zip was rebuilt again after the desktop-only packaging change was found to drop the Rockbox builds and their drive folders; its contract now lists RepriseOS, Rockbox 6G, PodBox, RockPod, iPod Classic and Desktop. The Y2 was not flashed and on-device behaviour is not verified. SHA-256 is in SHA256SUMS.
 </content>
   </entry>
   <entry>
@@ -51,7 +52,7 @@ Checks: the zip was rebuilt on the Mac from the working tree after the previous 
     <innioasis:downloads>36</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="1556490365" type="application/zip" innioasis:download_count="28" innioasis:asset_id="895965668"/>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="125" innioasis:asset_id="896033448"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="143" innioasis:asset_id="896033448"/>
     <content type="text">Development build of the vPod iPod classic emulator running @Igretis&#x27; RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2&#x27;s radio hardware stack. 
 
 This is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.

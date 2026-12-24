@@ -127,7 +127,7 @@
         "name": "rom_y2-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows-legacy.zip",
         "size": 436690015,
-        "download_count": 9,
+        "download_count": 10,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:28:43Z",
         "updated_at": "2026-11-22T22:29:04Z",
@@ -138,7 +138,7 @@
         "name": "rom_y2-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip",
         "size": 551597047,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:28:42Z",
         "updated_at": "2026-11-22T22:29:06Z",
@@ -167,15 +167,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706116543"
       },
       {
-        "id": 935094725,
+        "id": 936669227,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/stats.txt",
         "size": 5053,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-24T14:54:44Z",
-        "updated_at": "2026-12-24T14:54:44Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/935094725"
+        "created_at": "2026-12-24T20:42:17Z",
+        "updated_at": "2026-12-24T20:42:17Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/936669227"
       },
       {
         "id": 706114042,
@@ -212,7 +212,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 38,
+    "downloads": 40,
     "download_breakdown": {
       "tag": "v0.2.5-beta",
       "mirrors": "",
@@ -240,12 +240,12 @@
         {
           "name": "rom_y2-windows-legacy.zip",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows-legacy.zip",
-          "downloads": 9
+          "downloads": 10
         },
         {
           "name": "rom_y2-windows.zip",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip",
-          "downloads": 19
+          "downloads": 20
         },
         {
           "name": "rom_y2.zip",
@@ -358,15 +358,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706230074"
       },
       {
-        "id": 935094461,
+        "id": 936669145,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt",
         "size": 7770,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-24T14:54:40Z",
-        "updated_at": "2026-12-24T14:54:41Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/935094461"
+        "created_at": "2026-12-24T20:42:15Z",
+        "updated_at": "2026-12-24T20:42:15Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/936669145"
       },
       {
         "id": 706230077,
@@ -804,15 +804,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706215317"
       },
       {
-        "id": 935094291,
+        "id": 936669026,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/stats.txt",
         "size": 6947,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-24T14:54:37Z",
-        "updated_at": "2026-12-24T14:54:37Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/935094291"
+        "created_at": "2026-12-24T20:42:12Z",
+        "updated_at": "2026-12-24T20:42:13Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/936669026"
       },
       {
         "id": 706215320,
