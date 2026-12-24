@@ -167,15 +167,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706116543"
       },
       {
-        "id": 931165264,
+        "id": 932749685,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/stats.txt",
         "size": 5053,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-23T23:45:18Z",
-        "updated_at": "2026-12-23T23:45:18Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/931165264"
+        "created_at": "2026-12-24T06:20:08Z",
+        "updated_at": "2026-12-24T06:20:08Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/932749685"
       },
       {
         "id": 706114042,
@@ -358,15 +358,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706230074"
       },
       {
-        "id": 931165069,
+        "id": 932749479,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt",
         "size": 7770,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-23T23:45:16Z",
-        "updated_at": "2026-12-23T23:45:16Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/931165069"
+        "created_at": "2026-12-24T06:20:05Z",
+        "updated_at": "2026-12-24T06:20:06Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/932749479"
       },
       {
         "id": 706230077,
@@ -804,15 +804,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706215317"
       },
       {
-        "id": 931164866,
+        "id": 932749268,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/stats.txt",
         "size": 6947,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-23T23:45:14Z",
-        "updated_at": "2026-12-23T23:45:14Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/931164866"
+        "created_at": "2026-12-24T06:20:02Z",
+        "updated_at": "2026-12-24T06:20:03Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/932749268"
       },
       {
         "id": 706215320,
