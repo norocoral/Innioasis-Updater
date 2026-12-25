@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Package and release a single-firmware Y2 build - Innioasis Updater</title>
+  <meta name="description" content="--- name: y2-firmware-release description: Use when packaging a tested iPod Classic firmware as a single-flavour Iridium/vPod build, publishing it on the developer's own">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-firmware-release-skill.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Package and release a single-firmware Y2 build - Innioasis Updater">
+  <meta property="og:description" content="--- name: y2-firmware-release description: Use when packaging a tested iPod Classic firmware as a single-flavour Iridium/vPod build, publishing it on the developer's own">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-firmware-release-skill.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Package and release a single-firmware Y2 build - Innioasis Updater">
+  <meta name="twitter:description" content="--- name: y2-firmware-release description: Use when packaging a tested iPod Classic firmware as a single-flavour Iridium/vPod build, publishing it on the developer's own">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-firmware-release-skill.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-firmware-release-skill.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Package and release a single-firmware Y2 build</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><hr>
+<p>name: y2-firmware-release description: Use when packaging a tested iPod Classic firmware as a single-flavour Iridium/vPod build, publishing it on the developer&#x27;s own repository as a rom_y2.zip release, and optionally requesting a listing in Innioasis Updater. metadata:</p>
+<h2>version: &quot;1&quot;</h2>
+<h1 id="package-and-release-a-single-firmware-y2-build">Package and release a single-firmware Y2 build</h1>
+<p>A release is one firmware, one flashable <code>rom_y2.zip</code>, and a short page that tells an owner what it is and what was tested. The build comes from the shared <code>ryan-specter/y2linux-vpod</code> tree; the developer&#x27;s repository carries only the release asset, release notes, pinned build recipe and optional site. It does not fork the runner or host tools.</p>
+<p>Finish <code>y2-ipod-firmware</code> and any fixes from <code>y2-iridium-lab</code> first. Every shared fix should already be merged upstream or in a PR; build the release from the upstream commit or release that contains it.</p>
+<h2 id="1-prepare-the-flavour">1. Prepare the flavour</h2>
+<ul><li>Give the firmware a clear label, version and 4:3 splash (320x240 to 480x360).</li><li>Pin every input in <code>firmware/latest-inputs.json</code> (version, SHA-256, upstream<p>source and backup) and keep the fetched copies under <code>firmware/.cache/</code>. Prefer the original project&#x27;s upstream source; verify the SHA-256 before use.</p></li><li>Check the licence of the firmware and any included assets. Do not include an<p>Apple image you are not allowed to redistribute, an owner key, test-network credentials or a personal file.</p></li><li>For an existing Rockbox fork, add its pinned zip to<p><code>tools/fetch-first-install-inputs</code> and <code>CLASSIC_ROCKBOX_INPUTS</code>, add its entry to <code>CLASSIC_ROCKBOX_FORKS</code>, <code>EXPERIENCE_PRESETS</code> and <code>FIRMWARE_PRESET_SLUGS</code> as <code>vpod-&lt;id&gt;</code>, and update <code>.github/workflows/first-install.yml</code>. For a Classic 2.0.5-family body, pin its body and version marker in the same way.</p></li><li>The public package carries no owner SSH key (<code>--no-owner-key</code>). SSH stays off<p>by default; use a separate development build with <code>--remote</code> or <code>--ssh-on</code> only for testing and never publish it as the release asset.</p></li></ul>
+<h2 id="2-build-the-package">2. Build the package</h2>
+<p>Build the ARM programs and fetch verified inputs first:</p>
+<pre><code class="language-sh">tools/build-poc.sh
+tools/fetch-first-install-inputs baseline-324
+tools/fetch-classic-firmware
+tools/latest-inputs check</code></pre>
+<p>Build the single-flavour package with the documented preset. The shared base (RepriseOS, 2.0.5 OS, the Classic firmware partition, Rockbox, PodBox, RockPod, the extension set and offline own-extensions copy, radio firmware) goes into every package, whatever the experience; the experience contract only selects the default boot target and the visible rows:</p>
+<pre><code class="language-sh">python3 firmware/make-flash-package.py \
+  --experience vpod-&lt;flavour&gt; \
+  --release &quot;$RELEASE_DIR&quot; \
+  --radio-firmware &quot;$RADIOFW_DIR&quot; \
+  --classic-rockbox &quot;$ROCKBOX_ZIP&quot; \
+  --classic-podbox &quot;$PODBOX_ZIP&quot; \
+  --classic-rockpod &quot;$ROCKPOD_ZIP&quot; \
+  --classic-fw firmware/.cache/classic/qemu/Firmware-38.9.0.5 \
+  --label &quot;&lt;Label&gt;&quot; --fw-name &quot;&lt;Name&gt;&quot; \
+  --no-owner-key --out firmware/out/&lt;flavour&gt;</code></pre>
+<p>Add <code>--classic-reprise</code>, <code>--classic-osos</code>, <code>--classic-rvx</code>, <code>--classic-version</code> or a replacement <code>--classic-rockbox</code> when the flavour uses its own files. Every preset needs the reviewed radio firmware; do not publish a <code>--no-radio-firmware</code> development build. The builder writes the folder, zip and <code>SHA256SUMS</code>. CLI flags <code>--fw-description</code> and <code>--updater-icon</code> exist but <code>write_fw_package()</code> in the same file is not called from <code>main()</code> today, so they do not land in the output; Innioasis Updater CE metadata must be added manually or by wiring that helper. Keep <code>--iridium-revision</code> increasing when rebasing on a new Y2Linux release.</p>
+<h2 id="3-check-before-publishing">3. Check before publishing</h2>
+<p>The builder refuses missing inputs and runs its own image, boot and hash checks. Check the result yourself too:</p>
+<pre><code class="language-sh">cd firmware/out/&lt;flavour&gt;/&lt;package&gt;
+sha256sum -c SHA256SUMS
+debugfs -R &#x27;cat /usr/share/podium/seed/podium/experience&#x27; Y2ROOT.img
+debugfs -R &#x27;ls -l /usr/share/podium&#x27; Y2ROOT.img | grep owner_key   # must be empty</code></pre>
+<p>Confirm from the contract:</p>
+<ul><li><code>single=&lt;target&gt;</code> and <code>systems=&lt;target&gt;</code> (for example <code>rockbox:rockpod</code> or<p><code>reprise</code>), <code>label=&lt;Label&gt;</code>, <code>desktop=no</code>, <code>reborn=no</code>, <code>packages=no</code>;</p></li><li><code>splash=splash.fb</code> when a splash was used;</li><li>the intended boot target is the one the firmware has been tested with.</li></ul>
+<p>Run the focused host checks:</p>
+<pre><code class="language-sh">python3 firmware/poc/tests/test-experience-presets.py
+python3 firmware/poc/tests/test-stage-forks.py
+tools/test-all --device off</code></pre>
+<p>On a Y2, run the hardware checks from <code>y2-ipod-firmware</code>: first boot, splash, wheel, a real song, the firmware&#x27;s own themes/extensions/add-ons, the Quick Menu and USB if relevant. Keep proof under <code>docs/evidence/</code> with build hashes and what was not checked. A GUI claim needs the paired real iPod Classic frame; if it was not run, say so. If no Y2 was available, the release notes must say <strong>built, not verified on a Y2</strong> and list the first hardware checks.</p>
+<h2 id="4-publish-on-your-own-repository">4. Publish on your own repository</h2>
+<p>Create or use the developer&#x27;s own public GitHub repository. Keep it thin:</p>
+<ul><li>a tag named for the firmware version (for example <code>1.0.0</code>);</li><li>release assets: <code>rom_y2.zip</code> (the same full-install zip the builder<p>produced), <code>SHA256SUMS</code>, and optionally the <code>*-first-flash.zip</code> name and <code>updater.png</code> if useful;</p></li><li>release notes: what it is, the upstream Iridium/vPod base commit or release,<p>what changed, what was tested on a Y2 versus the host, what was not tested, and the flash safety warning;</p></li><li><code>README.md</code>: dependencies, the exact build command, the pinned upstream<p>inputs, the licence and attribution, a link to <code>https://github.com/ryan-specter/y2linux-vpod</code>, and the hardware test steps;</p></li><li>optional documentation site or mini-site under <code>docs/</code> or the repository<p>root.</p></li></ul>
+<p>Do not put the runner, host tools, extensions or a copy of the upstream build tree in the flavour repository. If the firmware needs a shared fix, open a PR to <code>ryan-specter/y2linux-vpod</code> (rule 2c) and release from the upstream commit that contains it.</p>
+<h2 id="5-optional-recommended-listing-in-innioasis-updater">5. Optional, recommended listing in Innioasis Updater</h2>
+<p>A release on GitHub works on its own. To make it installable from Innioasis Updater CE, follow the process documented at</p>
+<p><a href="https://innioasis.app/developers.html">https://innioasis.app/developers.html</a>. In short:</p>
+<ol><li>Make the firmware repository public with a published release that carries<p><code>rom_y2.zip</code> (the Y2 full-install package; keep Y1 assets separate).</p></li><li>Fork <code>https://github.com/ryan-specter/updater-ce-neo</code>, add the Y2 model<p>entry (or entries) for the project to <code>slidia_manifest.xml</code> with the repository, project URL and software name, test the model filters in Updater CE, and open a pull request.</p></li><li>Follow the site&#x27;s release checklist and asset naming rules on that page. The<p>listing is optional but recommended; it is not live until the manifest pull request is merged.</p></li></ol>
+<p>Tell the developer to keep one repository per firmware flavour, keep the release tag equal to the firmware version, and keep the package file named <code>rom_y2.zip</code>. Link back to the same Innioasis Updater page from the project README and release notes so owners can find the install path.</p>
+<h2 id="done">Done</h2>
+<ul><li><code>rom_y2.zip</code> and <code>SHA256SUMS</code> are built from pinned inputs with the complete<p>shared base, the right single-flavour contract, no owner key and no private data.</p></li><li>Host checks pass; Y2 checks and evidence exist, or the release says built but<p>not verified with the first hardware steps.</p></li><li>The public repository contains only the release asset, notes, pinned recipe<p>and documentation; shared improvements are upstream in <code>ryan-specter/y2linux-vpod</code>.</p></li><li>The Innioasis Updater listing process is linked and followed if the developer<p>wants the optional listing.</p></li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

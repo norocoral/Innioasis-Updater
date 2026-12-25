@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test and develop from Iridium Full over SSH - Innioasis Updater</title>
+  <meta name="description" content="--- name: y2-iridium-lab description: Use when a developer has installed Iridium Full on an Innioasis Y2 and wants to test their iPod Classic firmware with agentic tools">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-iridium-lab-skill.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Test and develop from Iridium Full over SSH - Innioasis Updater">
+  <meta property="og:description" content="--- name: y2-iridium-lab description: Use when a developer has installed Iridium Full on an Innioasis Y2 and wants to test their iPod Classic firmware with agentic tools">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-iridium-lab-skill.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Test and develop from Iridium Full over SSH - Innioasis Updater">
+  <meta name="twitter:description" content="--- name: y2-iridium-lab description: Use when a developer has installed Iridium Full on an Innioasis Y2 and wants to test their iPod Classic firmware with agentic tools">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-iridium-lab-skill.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-iridium-lab-skill.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Test and develop from Iridium Full over SSH</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><hr>
+<p>name: y2-iridium-lab description: Use when a developer has installed Iridium Full on an Innioasis Y2 and wants to test their iPod Classic firmware with agentic tools over SSH, find shared bugs in vPod and Iridium, and turn them into firmware-agnostic PRs for ryan-specter/y2linux-vpod without regressing other firmwares. metadata:</p>
+<h2>version: &quot;1&quot;</h2>
+<h1 id="test-and-develop-from-iridium-full-over-ssh">Test and develop from Iridium Full over SSH</h1>
+<p>Iridium Full is the development base. It carries every Classic firmware, the Rockbox slot, the extensions and the Linux desktop, so a developer can switch firmwares and test fixes on one player without reflashing. Single-firmware packages are release outputs, not a test base.</p>
+<p>Start with <code>AGENTS.md</code> and <code>docs/DEVELOPERS.md</code>. The rule that makes this work is rule 2c: an improvement found while testing one firmware must become a firmware-agnostic PR to <code>ryan-specter/y2linux-vpod</code>, and it must not regress the firmwares that already work.</p>
+<h2 id="1-install-iridium-full-and-reach-ssh">1. Install Iridium Full and reach SSH</h2>
+<ol><li>Get the Iridium Full preview release from<p><code>https://github.com/ryan-specter/y2linux-vpod/releases</code> (tag <code>0.9.0</code> or newer). Flash it with Innioasis Updater CE or SP Flash Tool in **Download Only** mode. The package writes BOOTIMG, RECOVERY, ANDROID and USRDATA only. Never write PRELOADER, UBOOT/LK, partition tables, NVRAM or calibration partitions.</p></li><li>Put the microSD card in if it is out, then follow the first-start<p>questions. Select is <strong>Choose a Network</strong>; Menu is <strong>Don&#x27;t connect</strong>. Wi-Fi is optional at setup.</p></li><li>On the player, open <strong>Settings &gt; Remote Access</strong>. A fresh public install has<p>SSH off. Turn on <strong>SSH over Wi-Fi</strong> and, if you want the USB network, **SSH over USB<strong>. </strong>Show Login** gives the address, user name and password (no key needed). While an iPod system runs, the guest owns USB; turn on **While iPod Runs** to keep Wi-Fi SSH during the guest (flag file <code>/data/podium/flags/manual/wifi_ssh_guest</code>).</p></li><li>The Wi-Fi listener is separate from USB, so only USB SSH disappears while a<p>guest runs unless <strong>While iPod Runs</strong> is on.</p></li><li>Connect:</li></ol>
+<pre><code class="language-sh"># Wi-Fi: use the player&#x27;s address from Settings &gt; Wi-Fi
+ssh root@&lt;player-wifi-ip&gt;
+
+# USB network on a computer with the cable: tools/y2 opens the link first.
+tools/y2 net up
+tools/y2 wait
+tools/y2 ssh</code></pre>
+<p><code>tools/y2 ssh</code> uses the default key <code>~/.ssh/y2_ed25519</code>; for a public image that logs in with the password from <strong>Show Login</strong>, use plain <code>ssh root@10.42.0.1</code> after <code>tools/y2 net up</code>. Check the session with:</p>
+<pre><code class="language-sh">podium-flags status
+uname -a
+ls /data/podium/logs</code></pre>
+<p>If a command changes the guest, the USB gadget or the disk, take the device lock first (it is stale after 30 minutes; never overwrite a younger lock):</p>
+<pre><code class="language-sh">cat /data/podium/LOCK
+echo &quot;dev &lt;task&gt; $(date +%s)&quot; &gt; /data/podium/LOCK
+# ... work ...
+rm -f /data/podium/LOCK</code></pre>
+<h2 id="2-run-the-firmware-you-are-porting">2. Run the firmware you are porting</h2>
+<p>Iridium Full has one Rockbox slot. <strong>Settings &gt; Rockbox Build</strong> chooses which installed Rockbox build fills it, and the next boot onboards that build with its own <code>.rockbox*</code> folder and our add-ons. <strong>Settings &gt; Reset &gt; Set up again</strong> asks the setup questions again and keeps the music. Use it to test onboarding of a new package or a new Rockbox fork.</p>
+<p>To test your own firmware build on the player, build the package from your clone and either flash a development package (with the owner&#x27;s go-ahead) or stage the files through Iridium&#x27;s own paths. Follow <code>docs/EXPERIENCES.md</code> and <code>firmware/poc/README.md</code>; never replace a system file without a backup and never flash or repartition without the owner&#x27;s explicit go-ahead. Keep the testing build separate from a public release.</p>
+<h2 id="3-agentic-test-loop">3. Agentic test loop</h2>
+<p>Run the host checks on the clone first, then build and test on the player:</p>
+<pre><code class="language-sh">tools/test-all                         # host tests, ARM build, read-only live check
+tools/test-all --device off            # host only, when no player is attached
+tools/build-poc.sh                     # build the ARM programs after a source change</code></pre>
+<p>Drive the real guest instead of trusting a log:</p>
+<pre><code class="language-sh">tools/e2e-guest.sh --host root@&lt;player-ip&gt; --modes &quot;rockbox:rockpod reprise&quot;
+tools/e2e-guest.sh --host root@&lt;player-ip&gt; --all
+tools/e2e-guest.sh --host root@&lt;player-ip&gt; --no-restart --keys &quot;MeqCPB&quot;
+tools/panel-shot out.png               # panel capture primitive
+tools/cam-shot out.png                 # camera frame of the real device
+tools/audio-mic-check --seconds 8      # quiet recording of real music</code></pre>
+<p><code>e2e-guest.sh</code> takes the device lock itself and refuses another live lock. It boots each guest, sends real key presses, checks the guest is still serving interrupts and frames, and reports the USB half as skipped when no computer is on the cable. Use the player&#x27;s own test-key interface only for input the script does not cover.</p>
+<p>For the firmware you are testing, check the way an owner would: the boot and menu, the wheel, album art, real music, settings that persist, the firmware&#x27;s own extension or add-on entries, and the shared Quick Menu (hold **Menu/Back + Select/OK**). If you change audio, record it with the microphone at a low level. If you change GUI behaviour, run the paired real iPod Classic test when one is attached and capture both in one frame; if not, say <code>not tested on real hardware</code> for the Classic side.</p>
+<p>Save evidence under <code>docs/evidence/&lt;UTC date&gt;-&lt;topic&gt;/README.md</code> with build hashes, exact commands, raw numbers, the frames or recording, and what was not checked. A host-only result is <code>built, not verified on a Y2</code>.</p>
+<h2 id="4-find-fixes-that-help-every-firmware">4. Find fixes that help every firmware</h2>
+<p>When your firmware misbehaves, first decide what layer owns the behaviour:</p>
+<table><thead><tr><th>Symptom</th><th>First place to look</th></tr></thead><tbody><tr><td>CPU, MMU, traps, timing, JIT, audio DSP bridge</td><td><code>firmware/runner/</code></td></tr><tr><td>Panel, wheel, power, USB gadget, HAL devices</td><td><code>firmware/poc/podium-emulator.c</code>, <code>firmware/runner/</code></td></tr><tr><td>Selector, onboarding, Rockbox slot, Quick Menu</td><td><code>firmware/poc/podium-conduit.c</code>, <code>iridium-*</code> tools</td></tr><tr><td>Guest USB stack, SCSI, host sync</td><td><code>firmware/runner/usb_bridge*.c</code>, <code>firmware/poc/podium-usbd</code>, <code>firmware/poc/podium-usb</code></td></tr><tr><td>Linux tools, catalogs, installs, extensions</td><td><code>firmware/poc/iridium-*</code>, <code>firmware/rvx/</code>, <code>repriseOS-extensions/</code></td></tr><tr><td>Firmware&#x27;s own menus, hooks or private patches</td><td>that firmware&#x27;s own project, extension or add-on</td></tr></tbody></table>
+<p>A bug is firmware-specific if it depends on a private symbol, private UI layout or a patch that only that firmware loads. That fix belongs in that firmware&#x27;s extension, add-on or own project. A bug is shared if the firmware relies on a hardware or protocol contract the runner or Linux side should honour: an endpoint halt, a packet boundary, a controller register, a timing window, a descriptor field, a filesystem rule or a USB presentation rule. Fix the contract in the shared layer, never by firmware name or <code>mode</code> string (<code>AGENTS.md</code> 2a).</p>
+<h2 id="5-regression-gate-and-usable-pr">5. Regression gate and usable PR</h2>
+<p>Before a shared fix goes upstream, run the path again on the firmwares that already work:</p>
+<ul><li><strong>Classic path:</strong> RepriseOS or the stock 2.0.5 body, and Rockbox.</li><li><strong>Video path:</strong> the retail Video firmware and Rockbox, when the shared Video<p>path changed.</p></li><li><strong>USB in Default/Passthrough mode:</strong> each affected firmware enumerates,<p>mounts, takes a write, ejects and comes back after a replug without the guest restarting.</p></li></ul>
+<p>A regression in another firmware blocks the change until it is fixed or reverted. Name each firmware&#x27;s result, the build hash and why any check could not run in the journal and in the PR.</p>
+<p>Open a separate PR for each fix against <code>ryan-specter/y2linux-vpod</code>. Fill in <code>.github/PULL_REQUEST_TEMPLATE.md</code>: the problem in one sentence, the trace, frame or log from the firmware that exposed it and from a second firmware on the same path, the smallest firmware-agnostic change, the tests run and their results, and what was not checked. Do not put the private fix in your flavour repository; a flavour repository carries only its release asset, README and optional site.</p>
+<h2 id="done">Done</h2>
+<ul><li>The developer can reach Iridium Full over SSH and switch to their firmware.</li><li>The test used real input and, for visible or audible claims, camera and<p>microphone evidence under <code>docs/evidence/</code> with hashes and limits.</p></li><li>Any shared fix is a small, firmware-agnostic PR with a regression result for<p>every firmware on the same path; no working firmware was broken.</p></li><li>The flavour repository holds no fork of the runner or host tools.</li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bring an iPod Classic firmware to the Y2 - Innioasis Updater</title>
+  <meta name="description" content="--- name: y2-ipod-firmware description: Use when a developer wants to run an iPod Classic firmware on the Innioasis Y2 through Iridium and vPod. Covers building a flavour">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-ipod-firmware-skill.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Bring an iPod Classic firmware to the Y2 - Innioasis Updater">
+  <meta property="og:description" content="--- name: y2-ipod-firmware description: Use when a developer wants to run an iPod Classic firmware on the Innioasis Y2 through Iridium and vPod. Covers building a flavour">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-ipod-firmware-skill.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bring an iPod Classic firmware to the Y2 - Innioasis Updater">
+  <meta name="twitter:description" content="--- name: y2-ipod-firmware description: Use when a developer wants to run an iPod Classic firmware on the Innioasis Y2 through Iridium and vPod. Covers building a flavour">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-ipod-firmware-skill.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-.agents-skills-y2-ipod-firmware-skill.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Bring an iPod Classic firmware to the Y2</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><hr>
+<p>name: y2-ipod-firmware description: Use when a developer wants to run an iPod Classic firmware on the Innioasis Y2 through Iridium and vPod. Covers building a flavour-specific Y2 package and rom_y2.zip, testing the firmware on a Y2 over SSH when one is available, building and validating blind when it is not, and turning fixes into firmware-agnostic PRs for ryan-specter/y2linux-vpod. metadata:</p>
+<h2>version: &quot;1&quot;</h2>
+<h1 id="bring-an-ipod-classic-firmware-to-the-y2">Bring an iPod Classic firmware to the Y2</h1>
+<p>The goal is a flashable Y2 package that boots the developer&#x27;s iPod Classic firmware on top of the shared Iridium and vPod base, with the right label and splash, and with every fix offered back upstream instead of kept in a private fork.</p>
+<p>Read <code>AGENTS.md</code> first, especially rules 2a (firmware neutrality), 2c (upstream every firmware improvement) and 4 (device safety). Read <code>docs/DEVELOPERS.md</code> for the three Y2 development paths and the relationship to Innioasis Updater.</p>
+<h2 id="before-you-start">Before you start</h2>
+<p>Ask the developer one question before promising a result: **do they have an Innioasis Y2 available for testing?** If yes, use the hardware steps below. If no, use the blind steps and say plainly that the package is built but not verified on a Y2.</p>
+<p>What the developer needs:</p>
+<ul><li>The iPod Classic firmware files they are allowed to redistribute or use:<p>a Rockbox <code>ipod6g</code> zip, or a decrypted Classic 2.0.5 body and OS image, or their own firmware project&#x27;s build output. Encrypted Apple images are not supported and must not be decrypted or redistributed by this project.</p></li><li>A clone of <code>https://github.com/ryan-specter/y2linux-vpod</code>.</li><li>Python 3.11 or later, <code>git</code>, <code>curl</code>, <code>unzip</code>, GNU <code>make</code>, <code>e2fsprogs</code><p>(<code>debugfs</code>, <code>e2fsck</code>, <code>mke2fs</code>), and an ARM hard-float cross toolchain (<code>arm-linux-gnueabihf-gcc</code>), or Docker/Colima for <code>tools/build-poc.sh</code>. Pillow is needed only when a splash image is used.</p></li><li>A microSD card for hardware testing, formatted as FAT32 for Rockbox or set up<p>by Iridium&#x27;s first-start onboarding.</p></li></ul>
+<h2 id="build-inputs">Build inputs</h2>
+<p>In the repository root:</p>
+<pre><code class="language-sh">tools/build-poc.sh                         # ARM programs, runtime and helpers
+tools/fetch-first-install-inputs baseline-324
+tools/fetch-classic-firmware               # iPod Classic 2.0.5 firmware partition
+tools/latest-inputs check                  # verify pinned shared inputs</code></pre>
+<p><code>tools/fetch-first-install-inputs</code> prints the unpacked Y2Linux release folder and the Rockbox, PodBox and RockPod zips. Use a newer Y2Linux tag when one is available. Never put an owner key in a public package.</p>
+<h2 id="choose-the-build-path">Choose the build path</h2>
+<h3 id="a-rockbox-or-a-rockbox-fork">A. Rockbox or a Rockbox fork</h3>
+<p>For a first port, test the fork with the stock Rockbox slot:</p>
+<pre><code class="language-sh">python3 firmware/make-flash-package.py \
+  --experience vpod-rockbox \
+  --release &quot;$RELEASE_DIR&quot; \
+  --radio-firmware &quot;$RADIOFW_DIR&quot; \
+  --classic-rockbox /path/to/myfork-ipod6g.zip \
+  --label &quot;MyFork&quot; --fw-name &quot;MyFork&quot; \
+  --splash artwork/splash.png \
+  --no-owner-key --out firmware/out/my-fork</code></pre>
+<p>The firmware must be an <code>ipod6g</code> Rockbox build (Classic 6G/7G target). For a dedicated flavour with its own folder, update URL and launcher entry, add it to <code>firmware/make-flash-package.py</code>:</p>
+<ul><li><code>CLASSIC_ROCKBOX_FORKS</code> (id, label, detail, update URL);</li><li><code>CLASSIC_ROCKBOX_INPUTS</code> and <code>tools/fetch-first-install-inputs</code> (pinned zip);</li><li><code>EXPERIENCE_PRESETS</code> and <code>FIRMWARE_PRESET_SLUGS</code> as <code>vpod-&lt;id&gt;</code>;</li><li><code>firmware/latest-inputs.json</code> (version, SHA-256, upstream and backup);</li><li><code>.github/workflows/first-install.yml</code> (add the preset to the build matrix);</li><li>the tests named under &quot;Checks&quot; below.</li></ul>
+<p>Every Rockbox profile keeps its own <code>.rockbox*</code> folder. The shared base also carries the Rockbox add-ons and the one-slot Rockbox onboarding contract in Iridium Full. Do not add a firmware-specific runner branch for the fork.</p>
+<h3 id="b-repriseos-revisionos-or-another-classic-205-body">B. RepriseOS, RevisionOS or another Classic 2.0.5 body</h3>
+<p>A Classic-family firmware has a bootable body and, for RepriseOS-derived builds, an extension directory. Supply the files directly rather than editing the tracked defaults:</p>
+<pre><code class="language-sh">python3 firmware/make-flash-package.py \
+  --experience vpod-reprise \
+  --release &quot;$RELEASE_DIR&quot; \
+  --radio-firmware &quot;$RADIOFW_DIR&quot; \
+  --classic-reprise /path/to/my-body.bin \
+  --classic-osos firmware/guest/classic-2.0.5/osos.bin \
+  --classic-rvx /path/to/extensions \
+  --classic-fw firmware/.cache/classic/qemu/Firmware-38.9.0.5 \
+  --label &quot;MyFirmware&quot; --fw-name &quot;MyFirmware&quot; \
+  --splash artwork/splash.png \
+  --no-owner-key --out firmware/out/my-firmware</code></pre>
+<ul><li><code>--classic-reprise</code> is the CFW body that boots in the Classic guest mode.</li><li><code>--classic-osos</code> is Apple&#x27;s decrypted 2.0.5 OS image, normally the tracked<p><code>firmware/guest/classic-2.0.5/osos.bin</code>. A pure retail 2.0.5 package uses the <code>vpod-classic</code> preset instead.</p></li><li><code>--classic-rvx</code> is the <code>.rvx</code> extension set; omit it or point at the tracked<p>set when the firmware does not load RepriseOS extensions.</p></li><li><code>--classic-version</code> sets the release marker when the firmware uses one.</li><li><code>--classic-fw</code> is required; the builder refuses a package that leaves out the<p>Classic firmware partition.</p></li></ul>
+<p>For a long-term flavour, pin the newest upstream file in <code>firmware/latest-inputs.json</code>, prefer its original upstream source with a verified SHA-256, keep the tracked copy or <code>build-inputs</code> release asset as the backup, and add a preset and tests if it gets its own menu name.</p>
+<h3 id="c-a-different-classic-firmware-project">C. A different Classic firmware project</h3>
+<p>If the project produces a decrypted OS/firmware pair that the runtime can boot, stage the pair as the Classic guest body and OS (or use the project&#x27;s own builder integration) and test which mode boots on a Y2. Do not force a firmware-specific workaround into <code>firmware/runner/</code>: if the firmware needs a new hardware or protocol contract, fix the shared layer and prove the existing firmwares still work (rule 2a and 2c).</p>
+<h2 id="testing-on-a-real-y2">Testing on a real Y2</h2>
+<p>Use <code>y2-iridium-lab</code> to install Iridium Full, connect over SSH and drive tests. For a single-firmware package:</p>
+<ol><li>Confirm the developer wants to flash. Flashing is destructive; use SP Flash<p>Tool in <strong>Download Only</strong> or Innioasis Updater CE. Write only BOOTIMG, RECOVERY, ANDROID and USRDATA. Never write PRELOADER, UBOOT/LK, partition tables, NVRAM or calibration partitions. Never use Format All + Download or Firmware Upgrade.</p></li><li>Put in the microSD card, follow the first-start questions, and confirm the<p>package boots straight into the target firmware with its label and splash.</p></li><li>Drive the wheel and buttons through the real input path. Check the menu,<p>album art, a real song, and that the firmware&#x27;s own settings persist.</p></li><li>If the firmware is Rockbox, check that its <code>.rockbox*</code> folder holds its own<p>settings and the add-ons, and that the theme is the fork&#x27;s theme. If it is RepriseOS/RevisionOS, check that its extensions load and its Settings rows open. The Quick Menu (hold <strong>Menu/Back + Select/OK</strong>) must still open.</p></li><li>If the guest uses USB, test a real host: enumerate, mount, write a file,<p>read it back, eject and replug. Do not change the USB path without also testing RepriseOS or 2.0.5 and Rockbox.</p></li><li>Save proof under <code>docs/evidence/&lt;UTC date&gt;-&lt;topic&gt;/README.md</code>: build hashes,<p>commands, raw results, camera frames or microphone recording, and what was not checked. A firmware GUI claim is paired with a real iPod Classic when one is attached; if not, label that side <code>not tested on real hardware</code>. Audio claims need a quiet microphone recording (<code>tools/audio-mic-check</code>).</p></li></ol>
+<h2 id="building-blind-no-y2-available">Building blind (no Y2 available)</h2>
+<p>The package can still be built and checked on the host. Do not call it verified. Run:</p>
+<pre><code class="language-sh">python3 firmware/poc/tests/test-experience-presets.py
+python3 firmware/poc/tests/test-stage-forks.py
+tools/test-all --device off
+tools/latest-inputs check</code></pre>
+<p>Then inspect the finished package before publishing:</p>
+<pre><code class="language-sh">cd firmware/out/&lt;package&gt;
+sha256sum -c SHA256SUMS
+debugfs -R &#x27;cat /usr/share/podium/seed/podium/experience&#x27; Y2ROOT.img
+debugfs -R &#x27;ls -l /podium/rb&#x27; Y2DATA.img
+debugfs -R &#x27;ls -l /usr/share/podium&#x27; Y2ROOT.img | grep owner_key   # must be empty</code></pre>
+<p>Confirm the experience contract has the expected <code>single</code>, <code>systems</code>, <code>label</code>, <code>desktop=no</code>, <code>reborn=no</code>, <code>packages=no</code> and <code>splash=splash.fb</code> (when used), and that the package carries the complete shared firmware base. The builder checks <code>radiofw/SHA256SUMS</code>, boot images, ext4 images and the package <code>SHA256SUMS</code>; use <code>tools/site/gen.py</code> only if you also edited the website.</p>
+<p>In the release notes and README write <strong>built, not verified on a Y2</strong>, list the host checks that passed, and name the first hardware checks the user should run: first boot, label and splash, wheel input, music, theme/add-ons, and USB if relevant. Give the exact flash steps and the safety warning above.</p>
+<h2 id="turn-fixes-into-upstream-prs">Turn fixes into upstream PRs</h2>
+<p>If the firmware exposes a bug in the shared runner, HAL, Linux tools or USB path, fix it in the shared repository under the rule in <code>AGENTS.md</code> 2c:</p>
+<ul><li>branch on hardware or protocol state, not on the firmware name or mode;</li><li>keep firmware-specific behaviour in that firmware&#x27;s extension, add-on or own<p>project;</p></li><li>test the other firmware on the same path before opening the pull request;</li><li>fill in <code>.github/PULL_REQUEST_TEMPLATE.md</code> with the trace or frame, the<p>smallest change, each firmware&#x27;s result and anything not run.</p></li></ul>
+<p>Do not keep a patched runner or host tool in the flavour repository. The release steps are in <code>y2-firmware-release</code>.</p>
+<h2 id="done">Done</h2>
+<ul><li>The package builds, its own checks pass, and the right <code>single</code> mode, label<p>and splash are in the experience contract.</p></li><li>On a Y2 (when available) the firmware boots, takes real input, plays real<p>music, and the shared Quick Menu and onboarding work; evidence is saved.</p></li><li>Without a Y2, the package is labelled built but not verified and has clear<p>hardware test steps.</p></li><li>Every shared fix is a usable, firmware-agnostic PR with regression results;<p>no firmware-specific workaround hides in the runner or Linux tools.</p></li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

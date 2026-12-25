@@ -13,6 +13,61 @@
     "icon_dark_url": "",
     "assets": [
       {
+        "id": 939008040,
+        "name": "rom_g5-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip",
+        "size": 2121936364,
+        "download_count": 0,
+        "content_type": "application/zip",
+        "created_at": "2026-12-25T06:36:58Z",
+        "updated_at": "2026-12-25T06:39:00Z",
+        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/939008040"
+      },
+      {
+        "id": 780627846,
+        "name": "rom_g5-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux.zip",
+        "size": 2096106471,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:12:03Z",
+        "updated_at": "2026-11-22T22:14:58Z",
+        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/780627846"
+      },
+      {
+        "id": 780627838,
+        "name": "rom_g5-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-macos.zip",
+        "size": 2132109805,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:12:03Z",
+        "updated_at": "2026-11-22T22:15:10Z",
+        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/780627838"
+      },
+      {
+        "id": 939008039,
+        "name": "rom_g5-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip",
+        "size": 2123522079,
+        "download_count": 0,
+        "content_type": "application/zip",
+        "created_at": "2026-12-25T06:36:58Z",
+        "updated_at": "2026-12-25T06:38:11Z",
+        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/939008039"
+      },
+      {
+        "id": 780627836,
+        "name": "rom_g5-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows.zip",
+        "size": 2088232626,
+        "download_count": 13,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:12:03Z",
+        "updated_at": "2026-11-22T22:15:03Z",
+        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/780627836"
+      },
+      {
         "id": 746404365,
         "name": "rom_g5.zip",
         "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
@@ -35,39 +90,6 @@
         "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/746405052"
       },
       {
-        "id": 780627836,
-        "name": "rom_g5-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows.zip",
-        "size": 2088232626,
-        "download_count": 12,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:12:03Z",
-        "updated_at": "2026-11-22T22:15:03Z",
-        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/780627836"
-      },
-      {
-        "id": 780627838,
-        "name": "rom_g5-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-macos.zip",
-        "size": 2132109805,
-        "download_count": 3,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:12:03Z",
-        "updated_at": "2026-11-22T22:15:10Z",
-        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/780627838"
-      },
-      {
-        "id": 780627846,
-        "name": "rom_g5-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux.zip",
-        "size": 2096106471,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:12:03Z",
-        "updated_at": "2026-11-22T22:14:58Z",
-        "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/780627846"
-      },
-      {
         "id": 939008042,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/stats.txt",
@@ -80,20 +102,20 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 18,
+    "downloads": 19,
     "download_breakdown": {
       "tag": "MX4_EN-V1.11-20260727",
       "mirrors": "",
       "firmware": [
         {
-          "name": "rom_g5.zip",
-          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
-          "downloads": 2
+          "name": "rom_g5-linux-legacy.zip",
+          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip",
+          "downloads": 0
         },
         {
-          "name": "rom_g5-windows.zip",
-          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows.zip",
-          "downloads": 12
+          "name": "rom_g5-linux.zip",
+          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux.zip",
+          "downloads": 1
         },
         {
           "name": "rom_g5-macos.zip",
@@ -101,9 +123,19 @@
           "downloads": 3
         },
         {
-          "name": "rom_g5-linux.zip",
-          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux.zip",
-          "downloads": 1
+          "name": "rom_g5-windows-legacy.zip",
+          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip",
+          "downloads": 0
+        },
+        {
+          "name": "rom_g5-windows.zip",
+          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows.zip",
+          "downloads": 13
+        },
+        {
+          "name": "rom_g5.zip",
+          "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
+          "downloads": 2
         }
       ],
       "portable": []
